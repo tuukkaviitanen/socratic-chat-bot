@@ -4,7 +4,7 @@
 
 ## Try it out live
 
-Stop by for a chat at https://socratic-chat-bot.tuukka.net
+~~Stop by for a chat at https://socratic-chat-bot.tuukka.net~~
 
 The hosted application's CPU usage is restricted, so the response speed is quite slow. For better performance, you can [host it yourself with Docker](#try-running-it-locally-with-docker)!
 
